@@ -85,6 +85,3 @@ Access Denied.
 
 The project successfully prevents SQL Injection attacks, encrypts sensitive user information, and restricts unauthorized access using capability-based validation.
 
-## Internship
-
-CodeAlpha Java Programming Internship
